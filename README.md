@@ -1,5 +1,3 @@
-Here is a professional README.md file for your Business Portal application. You can directly create a file named README.md in your project root and paste this content.
-
 Business Portal
 
 A Spring Boot based Business Portal application that allows users to register, login securely, and manage business information using CRUD operations.
