@@ -71,12 +71,6 @@ After BCrypt encryption:
 $2a$10$7xY8gZPq9Lz....
 
 
-BCrypt provides:
-
-Secure hashing
-Automatic salt generation
-Protection against password attacks
-📂 Project Structure
 BusinessPortal
 │
 ├── src/main/java
@@ -121,6 +115,7 @@ BusinessPortal
     │   └── list-business.html
     │
     └── application.properties
+
 
 🗄️ Database Configuration
 
