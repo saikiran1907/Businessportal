@@ -1,4 +1,5 @@
 Business Portal
+
 A Spring Boot based Business Portal application that allows users to register, login securely, and manage business information using CRUD operations.
 
 The application uses Spring Security for authentication and BCryptPasswordEncoder for secure password encryption.
